@@ -1,0 +1,8 @@
+PRÁCTICA JDBC — variantes del ejercicio NegocioApp
+Ejercicios 01–06: misma estructura de seis clases de la profesora, con una consulta adicional distinta. 07: transacciones del caso práctico anterior.
+1. Ejecuta base_datos.sql del ejercicio elegido en MySQL Workbench.
+2. En IntelliJ, añade MySQL Connector/J y copia la carpeta del paquete dentro de src. Para 07 copia el .java directamente en src.
+3. Comprueba usuario y contraseña (root/root, como en el ejemplo original).
+4. Ejecuta la clase App correspondiente o VentaConStock.
+5. Lee primero ENUNCIADO.txt e intenta resolverlo sin mirar la solución.
+Nota: borrar una fila referenciada por otra tabla produce un error de clave foránea. Se conserva el manejo de SQLException de la profesora (sale del menú y cierra conexión). Las entidades son ejemplos didácticos, no aplicaciones completas.

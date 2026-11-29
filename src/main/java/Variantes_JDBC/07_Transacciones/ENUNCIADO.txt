@@ -1,0 +1,1 @@
+Registrar una venta y descontar stock en una misma transacción. Probar una cantidad válida y otra superior al stock. Explicar commit, rollback y autoCommit.

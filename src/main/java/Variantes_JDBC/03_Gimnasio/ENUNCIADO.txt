@@ -1,0 +1,11 @@
+EJERCICIO 3: GIMNASIO
+Crea una aplicación JDBC para gestionar actividad y inscripcion.
+1. Mostrar driver, versión, tablas y columnas de la primera tabla al arrancar.
+2. Dar de alta un actividad con nombre, cuota y código de monitor.
+3. Eliminar por código.
+4. Actualizar cuota por código.
+5. Registrar inscripcion con fecha actual y código de actividad.
+6. Listar ambos tipos de objetos, incluyendo ResultSetMetaData.
+7. Buscar por nombre.
+8. Salir cerrando la conexión.
+Prueba con código 2 para borrar un registro sin referencias; código 1 tiene una operación asociada.

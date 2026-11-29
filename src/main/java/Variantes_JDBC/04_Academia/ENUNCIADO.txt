@@ -1,0 +1,11 @@
+EJERCICIO 4: ACADEMIA
+Crea una aplicación JDBC para gestionar curso y matricula.
+1. Mostrar driver, versión, tablas y columnas de la primera tabla al arrancar.
+2. Dar de alta un curso con nombre, precio y código de profesor.
+3. Eliminar por código.
+4. Actualizar precio por código.
+5. Registrar matricula con fecha actual y código de curso.
+6. Listar ambos tipos de objetos, incluyendo ResultSetMetaData.
+7. Filtrar por profesor.
+8. Salir cerrando la conexión.
+Prueba con código 2 para borrar un registro sin referencias; código 1 tiene una operación asociada.
