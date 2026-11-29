@@ -1,3 +1,5 @@
+package JDBC_GESTOR_RECETAS;
+
 public class Receta {
 
     private int id;

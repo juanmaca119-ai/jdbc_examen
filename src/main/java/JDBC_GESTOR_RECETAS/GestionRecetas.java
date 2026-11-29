@@ -1,3 +1,5 @@
+package JDBC_GESTOR_RECETAS;
+
 import java.sql.CallableStatement;
 import java.sql.Connection;
 import java.sql.PreparedStatement;
@@ -139,9 +141,9 @@ public class GestionRecetas {
             try (ResultSet rs = pstmt.executeQuery()) {
                 if (rs.next()) {
                     Receta r = construirReceta(rs);
-                    System.out.println("Receta encontrada: " + r);
+                    System.out.println("JDBC_GESTOR_RECETAS.Receta encontrada: " + r);
                 } else {
-                    System.out.println("Receta no encontrada.");
+                    System.out.println("JDBC_GESTOR_RECETAS.Receta no encontrada.");
                 }
             }
 
@@ -182,7 +184,7 @@ public class GestionRecetas {
 
             int filas = pstmt.executeUpdate();
             if (filas > 0) {
-                System.out.println("Receta modificada correctamente. Filas afectadas: " + filas);
+                System.out.println("JDBC_GESTOR_RECETAS.Receta modificada correctamente. Filas afectadas: " + filas);
             } else {
                 System.out.println("No existe ninguna receta con el ID " + id);
             }
@@ -201,7 +203,7 @@ public class GestionRecetas {
 
             int filas = pstmt.executeUpdate();
             if (filas > 0) {
-                System.out.println("Receta eliminada correctamente. Filas afectadas: " + filas);
+                System.out.println("JDBC_GESTOR_RECETAS.Receta eliminada correctamente. Filas afectadas: " + filas);
             } else {
                 System.out.println("No existe ninguna receta con el ID " + id);
             }
@@ -313,7 +315,7 @@ public class GestionRecetas {
         return new Receta(nombre, categoria, tiempo, dificultad, raciones);
     }
 
-    //método auxiliar para convertir la fila actual del ResultSet en un objeto Receta
+    //método auxiliar para convertir la fila actual del ResultSet en un objeto JDBC_GESTOR_RECETAS.Receta
     private static Receta construirReceta(ResultSet rs) throws SQLException {
         return new Receta(
                 rs.getInt("id"),

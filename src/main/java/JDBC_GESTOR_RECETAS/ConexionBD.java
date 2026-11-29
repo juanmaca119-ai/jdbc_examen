@@ -1,3 +1,5 @@
+package JDBC_GESTOR_RECETAS;
+
 import java.sql.Connection;
 import java.sql.DriverManager;
 import java.sql.SQLException;
@@ -8,7 +10,7 @@ public class ConexionBD {
     private static final String USUARIO = "root";
     private static final String CONTRASENA = "root";
 
-    // Método que usa GestionRecetas
+    // Método que usa JDBC_GESTOR_RECETAS.GestionRecetas
     public static Connection getConexion() throws SQLException {
         return DriverManager.getConnection(URL, USUARIO, CONTRASENA);
     }
